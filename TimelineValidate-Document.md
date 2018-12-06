@@ -153,6 +153,7 @@ Validate.is('thinkphp@qq.com', 'email');  // true
 Validate.is('2016-jj-03', 'date');  // false
 Validate.in('a', ['a', 'b', 'c']); // true
 Validate.gt(10, 8);        // true
+Validate.regex('  123', /^\\s*|\\d*$/)); // true
 ```
 
 ### 内置规则
@@ -329,8 +330,12 @@ if(!validate.check(data)){
 // let rule = [['price', 'lt:market_price']];
 let rule = [['price', '<:market_price']];
 ```
-
-
+##### 正则表达式
+```
+// 如果正则中包含"|"符号，必须使用数组模式定义规则
+// let rule = [['name', ['/^\\w+\\s+|\\d+$/i']]];
+let rule = [['name','\\w+\\d+']];
+```
 
 
 
