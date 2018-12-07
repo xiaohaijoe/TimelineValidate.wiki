@@ -259,9 +259,9 @@ let rule = [['num', 'notBetween:1,10']];
 ##### length
 ```
 // 验证某个字段的值的长度是否在某个范围，例如：
-let rule = [['num', 'length:4,25']];
+let rule = [['num', 'len:4,25']];
 // 或者指定长度
-let rule = [['num', 'length:4']];
+let rule = [['num', 'len:4']];
 ```
 ##### max
 ```
